@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Javvaji Saichandu – Developer Support Engineer</title>
+<meta name="claude:search" content="Personal portfolio website for Javvaji Saichandu, a developer support engineer in Hyderabad. Shows work experience in API troubleshooting and incident triage, skills, four Python projects, education and certifications. Looks like a clean single-page developer résumé site with an animated request log in the header.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2F6; --surface:#FFFFFF; --ink:#14202B; --muted:#4F6172; --line:#CBD5DF;
+  --accent:#1F4FE0; --accent-ink:#FFFFFF; --term:#0F1A24; --term-ink:#C9D6E2; --ok:#4ADE80; --err:#FF7A7A; --warn:#F5C451;
+  --display:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;
+  --body:"Instrument Sans","Segoe UI",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E151C; --surface:#16212B; --ink:#E7EEF5; --muted:#9DB0C2; --line:#2A3947;
+    --accent:#7FA2FF; --accent-ink:#0E151C; --term:#0A1016; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E151C; --surface:#16212B; --ink:#E7EEF5; --muted:#9DB0C2; --line:#2A3947;
+  --accent:#7FA2FF; --accent-ink:#0E151C; --term:#0A1016; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;letter-spacing:-.01em}
+nav{display:flex;gap:22px;flex-wrap:wrap;padding:22px 0;font-weight:500;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+nav .brand{color:var(--ink);font-family:var(--display);font-weight:700;margin-right:auto;font-size:17px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:48px 0 72px}
+.hero h1{font-size:clamp(40px,6.5vw,72px);font-weight:700}
+.hero .role{font-family:var(--display);font-size:clamp(20px,2.6vw,26px);color:var(--muted);margin:14px 0 20px;font-weight:500}
+.hero p{max-width:52ch;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+.term{background:var(--term);color:var(--term-ink);border-radius:12px;padding:18px 18px 20px;font:400 13px/1.7 var(--mono);box-shadow:0 18px 40px -22px rgba(0,0,0,.55);overflow-x:auto}
+.term .bar{display:flex;justify-content:space-between;color:#7D92A6;margin-bottom:10px;font-size:12px;gap:12px}
+.term .row{white-space:pre;opacity:0;animation:show .01s forwards}
+.term .ok{color:var(--ok)} .term .err{color:var(--err)} .term .warn{color:var(--warn)} .term .dim{color:#7D92A6}
+.term .row:nth-child(2){animation-delay:.4s}.term .row:nth-child(3){animation-delay:1s}
+.term .row:nth-child(4){animation-delay:1.6s}.term .row:nth-child(5){animation-delay:2.3s}
+.term .row:nth-child(6){animation-delay:3s}.term .row:nth-child(7){animation-delay:3.7s}
+@keyframes show{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.term .row{opacity:1;animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+section{padding:56px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+.job{display:grid;grid-template-columns:220px 1fr;gap:32px}
+.job .meta{color:var(--muted);font-size:15px}
+.job h3{font-size:24px;margin-bottom:4px}
+.job ul{margin:0;padding-left:20px;max-width:68ch}
+.job li{margin-bottom:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0 0 36px;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
+.stats div{padding:18px 20px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font:700 34px/1 var(--display);color:var(--accent);margin-bottom:6px}
+.stats span{font-size:14px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 48px}
+.skills h3{font-size:19px;margin-bottom:8px}
+.skills p{margin:0;color:var(--muted)}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card.big{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.3fr;gap:28px;border-left:5px solid var(--accent)}
+.card h3{font-size:22px;margin-bottom:6px}
+.card .stack{font:400 13px/1.5 var(--mono);color:var(--muted);margin:0 0 10px}
+.card p{margin:0}
+.card .res{font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.two h3{font-size:21px;margin-bottom:10px}
+.two ul{list-style:none;padding:0;margin:0}
+.two li{padding:10px 0;border-bottom:1px solid var(--line)}
+.two li:last-child{border-bottom:0}
+.two small{display:block;color:var(--muted);font-size:14px}
+.contact p{max-width:52ch;margin:0 0 20px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;gap:32px;padding-bottom:48px}
+  .job{grid-template-columns:1fr;gap:12px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .skills,.proj,.two,.card.big{grid-template-columns:1fr}
+  .card.big{gap:10px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <span class="brand">Saichandu</span>
+    <a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>Javvaji Saichandu</h1>
+      <div class="role">Developer Support Engineer</div>
+      <p>I find out why APIs fail. I read the logs, error codes and payloads, reproduce the defect with Development and QA, and write down the fix so the same problem gets solved faster next time.</p>
+      <div class="btns">
+        <a class="btn primary" href="#experience">See my work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="term" role="img" aria-label="Illustrative example of tracing an API failure through a request log to its root cause">
+      <div class="bar"><span>how I trace a failing request</span><span>illustrative example</span></div>
+      <div class="row">POST /v1/orders  <span class="err">500</span>  1204ms</div>
+      <div class="row dim">  trace_id=a91f  error="upstream timeout"</div>
+      <div class="row">  → compare payload with last <span class="ok">200</span> response</div>
+      <div class="row">  → field <span class="warn">"currency"</span> missing in request</div>
+      <div class="row">  → reproduce in test, confirm with QA</div>
+      <div class="row"><span class="ok">root cause found · runbook updated</span></div>
+    </div>
+  </header>
+</div>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="stats">
+      <div><b>30%</b><span>faster incident resolution</span></div>
+      <div><b>40%</b><span>faster onboarding</span></div>
+      <div><b>25%</b><span>fewer recurring tickets</span></div>
+      <div><b>100+</b><span>API endpoints tested</span></div>
+    </div>
+    <div class="job">
+      <div class="meta">Dec 2025 – Present<br>Hyderabad</div>
+      <div>
+        <h3>Developer Support Engineer (API &amp; Product), Genpact</h3>
+        <ul>
+          <li>Investigated API failures by analyzing application logs, error codes and request/response payloads, and cut incident resolution time by 30% through root cause analysis.</li>
+          <li>Triaged and reproduced 50+ defects with Development and QA teams, validated fixes, and supported production deployments with minimal post-release issues.</li>
+          <li>Ran functional, integration and regression tests across 100+ API endpoints with a 95% pass rate.</li>
+          <li>Wrote and maintained 25+ troubleshooting guides and knowledge-base articles, which made onboarding 40% faster and reduced recurring tickets by 25%.</li>
+          <li>Shared technical findings with cross-functional teams, prioritized issues and validated resolutions.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Incident and log analysis</h3><p>Incident triage, log analysis, root cause analysis, error-code and payload analysis, defect reproduction, production support</p></div>
+      <div><h3>Programming and data</h3><p>Python, SQL, JSON, MySQL</p></div>
+      <div><h3>Web and APIs</h3><p>REST API troubleshooting, HTTP request/response analysis, Flask</p></div>
+      <div><h3>Tools and documentation</h3><p>Git, GitHub, VS Code, defect tracking, troubleshooting guides, knowledge-base articles</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="proj">
+      <article class="card big">
+        <div>
+          <h3>Money Laundering Detection</h3>
+          <p class="stack">Python, Django, machine learning</p>
+        </div>
+        <p>A machine-learning model that flags suspicious transactions. <span class="res">92% accuracy on test datasets, with false positives down 15% against baseline models.</span></p>
+      </article>
+      <article class="card">
+        <h3>Organ Donation System</h3>
+        <p class="stack">Python, Flask, HTML, CSS, JavaScript</p>
+        <p>A full-stack web app with campaign analytics. <span class="res">Donor registrations up 25%, outreach effectiveness up 15%.</span></p>
+      </article>
+      <article class="card">
+        <h3>Real-Time Face &amp; Eye Detection</h3>
+        <p class="stack">Python, OpenCV, NumPy</p>
+        <p>A computer vision system with voice commands. <span class="res">Automated 20+ tasks, cut manual effort by 40%, 95% voice accuracy.</span></p>
+      </article>
+      <article class="card">
+        <h3>Desktop AI Assistant</h3>
+        <p class="stack">Python, PyAutoGUI, Pywinauto, NLP</p>
+        <p>A hands-free assistant that uses natural language processing to run tasks on the desktop.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education and certifications</h2>
+    <div class="two">
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li>Bachelor’s in Computer Science<small>Vignana Bharathi Institute of Technology, Hyderabad · 2022–2025 · GPA 7.0</small></li>
+          <li>Diploma in Mechanical Engineering<small>Swarna Bharathi Institute of Technology, Khammam · 2019–2022 · GPA 8.0</small></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Certifications</h3>
+        <ul>
+          <li>Zscaler Zero Trust Associate (ZTCA)<small>Zscaler Academy</small></li>
+          <li>Machine Learning For All<small>Infosys Springboard / Coursera</small></li>
+          <li>Google Android Developer<small>AICTE-EDUSKILLS</small></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Looking for someone to untangle a failing API or write the runbook that prevents the next one? Send me a message.</p>
+    <div class="btns"><a class="btn primary" href="mailto:javvajisaichandu@gmail.com">javvajisaichandu@gmail.com</a></div>
+  </div>
+</section>
+
+<footer><div class="wrap">Javvaji Saichandu · Khammam, Telangana, India</div></footer>
+</body>
+</html>
